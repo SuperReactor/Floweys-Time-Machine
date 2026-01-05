@@ -1,4 +1,4 @@
 # Flowey's Time Machine
 Undertale SAVE editor
 
-http://crumblingstatue.github.io/FloweysTimeMachine
+[See here](https://superreactor.github.io/Floweys-Time-Machine)
